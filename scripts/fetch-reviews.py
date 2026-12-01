@@ -128,6 +128,8 @@ def build_review_schema(place):
     data = {
         "@context": "https://schema.org",
         "@type": "HVACBusiness",
+        "@id": "https://sandysheatingandair.com/#business",
+        "url": "https://sandysheatingandair.com/",
         "name": "Sandy's Heating & Air",
         "aggregateRating": {
             "@type": "AggregateRating",
