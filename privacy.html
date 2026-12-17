@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy | Sandy&#x27;s Heating &amp; Air</title>
+<meta name="description" content="How Sandy&#x27;s Heating &amp; Air uses website analytics and the choices you have.">
+<style>
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#222;background:#fafafa;line-height:1.65}
+  main{max-width:720px;margin:0 auto;padding:40px 22px 60px}
+  h1{font-size:30px;margin:0 0 4px} h2{font-size:18px;margin:28px 0 8px}
+  .updated{color:#666;font-size:13px;margin:0 0 24px} a{color:inherit}
+</style>
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-FCK5BTZSJQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-FCK5BTZSJQ');
+  // Count phone and email taps as visitor actions (the number or address itself is not sent)
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="mailto:"]');
+    if (a) gtag('event', a.getAttribute('href').indexOf('tel:') === 0 ? 'phone_click' : 'email_click');
+  });
+</script>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="updated">Effective December 17, 2026</p>
+<p>This page explains what Sandy&#x27;s Heating &amp; Air learns about visitors to this website and the choices you have. We don't sell your information.</p>
+<h2>Website analytics</h2>
+<p>We use Google Analytics to understand how people find and use this site, such as which pages are visited, roughly where visitors are located, what device they use, and whether they tap to call or email us. Google Analytics uses cookies and similar technology to collect this information, and Google processes it under its own <a href="https://policies.google.com/privacy" rel="noopener">Privacy Policy</a>. We use these reports only to improve the site. They don't tell us who you are.</p>
+<h2>Information you send us</h2>
+<p>If you call, email or fill in a form on this site, we use what you send only to answer you and provide the service you ask about.</p>
+<h2>Your choices</h2>
+<p>You can block or delete cookies in your browser settings, or install Google's <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener">Analytics opt-out add-on</a>. The site works the same either way.</p>
+<h2>Contact</h2>
+<p>Questions about this policy can go to us using the contact details on our <a href="/">home page</a>.</p>
+</main>
+</body>
+</html>
